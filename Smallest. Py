@@ -1,0 +1,10 @@
+a, b, c = map(int, input().split())
+
+if a < b and a < c:
+    print("%d is smaller" % a)
+
+elif b < a and b < c:
+    print("%d is smaller" % b)
+
+else:
+    print("%d is smaller" % c)
